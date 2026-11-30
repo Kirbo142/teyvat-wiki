@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elemental Reactions - Teyvat Wiki</title>
+<link rel="stylesheet" href="region.css">
+</head>
+<body class="theme-reactions">
+
+<header class="region-header">
+  <a class="back-home" href="index.html">&larr; Home</a>
+  <h1>Elemental Reactions</h1>
+  <p>Two elements meet, and Teyvat reacts</p>
+</header>
+
+<nav class="topic-nav" aria-label="Element pages">
+  <a href="elements.html">Elements</a>
+  <a href="lunar-elements.html">Lunar Elements</a>
+  <a href="elemental-reactions.html" aria-current="page">Elemental Reactions</a>
+</nav>
+
+<main class="grid">
+
+  <section class="card lore">
+    <h2>How reactions work</h2>
+    <p>When an element hits an enemy that already has a different element on it, a reaction can happen. Reactions deal extra damage, create effects or change the battlefield.</p>
+    <p>Reactions are grouped by type: Amplifying reactions increase damage, Transformative reactions deal their own damage, Catalyze reactions boost the follow-up hits, and some reactions have special effects. Lunar reactions have their own page.</p>
+  </section>
+
+  <section class="card collectibles">
+    <h2>Types</h2>
+    <ul class="list scroll">
+      <li><div><h3>Amplifying</h3><p>Vaporize and Melt.</p></div><span class="count">2</span></li>
+      <li><div><h3>Transformative</h3><p>Their own damage, boosted by Elemental Mastery.</p></div><span class="count">9</span></li>
+      <li><div><h3>Catalyze</h3><p>Aggravate and Spread.</p></div><span class="count">2</span></li>
+      <li><div><h3>Other</h3><p>Frozen, Quicken and Crystallize.</p></div><span class="count">3</span></li>
+    </ul>
+  </section>
+
+  <!-- class "quests" so the existing chip filter in region.js works without changes -->
+  <section class="card quests wide">
+    <h2>All reactions</h2>
+    <div class="filters" role="group" aria-label="Filter reactions">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="amplifying">Amplifying</button>
+      <button class="chip" data-filter="transformative">Transformative</button>
+      <button class="chip" data-filter="catalyze">Catalyze</button>
+      <button class="chip" data-filter="other">Other</button>
+      <button class="chip" data-filter="lunar">Lunar</button>
+    </div>
+
+    <ul class="list scroll">
+
+      <li data-type="amplifying">
+        <span class="tag amplifying">Amplifying</span>
+        <p>Vaporize</p>
+        <p class="how formula"><span class="pill pyro">Pyro</span><span class="plus">+</span><span class="pill hydro">Hydro</span></p>
+        <p class="how">Increases damage. Pyro on Hydro gives a bigger bonus than Hydro on Pyro.</p>
+      </li>
+
+      <li data-type="amplifying">
+        <span class="tag amplifying">Amplifying</span>
+        <p>Melt</p>
+        <p class="how formula"><span class="pill pyro">Pyro</span><span class="plus">+</span><span class="pill cryo">Cryo</span></p>
+        <p class="how">Increases damage. Cryo on Pyro gives a bigger bonus than Pyro on Cryo.</p>
+      </li>
+
+      <li data-type="transformative">
+        <span class="tag transformative">Transformative</span>
+        <p>Overloaded</p>
+        <p class="how formula"><span class="pill pyro">Pyro</span><span class="plus">+</span><span class="pill electro">Electro</span></p>
+        <p class="how">Causes an explosion that deals Pyro damage and knocks enemies back.</p>
+      </li>
+
+      <li data-type="transformative">
+        <span class="tag transformative">Transformative</span>
+        <p>Electro-Charged</p>
+        <p class="how formula"><span class="pill electro">Electro</span><span class="plus">+</span><span class="pill hydro">Hydro</span></p>
+        <p class="how">Deals repeated Electro damage and can hit nearby wet enemies.</p>
+      </li>
+
+      <li data-type="transformative">
+        <span class="tag transformative">Transformative</span>
+        <p>Superconduct</p>
+        <p class="how formula"><span class="pill electro">Electro</span><span class="plus">+</span><span class="pill cryo">Cryo</span></p>
+        <p class="how">Deals Cryo damage in an area and lowers the Physical RES of enemies.</p>
+      </li>
+
+      <li data-type="transformative">
+        <span class="tag transformative">Transformative</span>
+        <p>Swirl</p>
+        <p class="how formula"><span class="pill anemo">Anemo</span><span class="plus">+</span>Pyro / Hydro / Electro / Cryo</p>
+        <p class="how">Spreads the element to nearby enemies and deals extra damage.</p>
+      </li>
+
+      <li data-type="transformative">
+        <span class="tag transformative">Transformative</span>
+        <p>Burning</p>
+        <p class="how formula"><span class="pill pyro">Pyro</span><span class="plus">+</span><span class="pill dendro">Dendro</span></p>
+        <p class="how">Deals continuous Pyro damage to the target.</p>
+      </li>
+
+      <li data-type="transformative">
+        <span class="tag transformative">Transformative</span>
+        <p>Bloom</p>
+        <p class="how formula"><span class="pill hydro">Hydro</span><span class="plus">+</span><span class="pill dendro">Dendro</span></p>
+        <p class="how">Creates a Dendro Core that explodes after a short time.</p>
+      </li>
+
+      <li data-type="transformative">
+        <span class="tag transformative">Transformative</span>
+        <p>Hyperbloom</p>
+        <p class="how formula"><span class="pill dendro">Dendro Core</span><span class="plus">+</span><span class="pill electro">Electro</span></p>
+        <p class="how">The Dendro Core turns into homing projectiles that hit enemies.</p>
+      </li>
+
+      <li data-type="transformative">
+        <span class="tag transformative">Transformative</span>
+        <p>Burgeon</p>
+        <p class="how formula"><span class="pill dendro">Dendro Core</span><span class="plus">+</span><span class="pill pyro">Pyro</span></p>
+        <p class="how">The Dendro Core explodes in a large area and deals Dendro damage.</p>
+      </li>
+
+      <li data-type="transformative">
+        <span class="tag transformative">Transformative</span>
+        <p>Shatter</p>
+        <p class="how formula"><span class="pill cryo">Frozen enemy</span><span class="plus">+</span>Strong blunt hit</p>
+        <p class="how">A heavy hit on a Frozen enemy breaks the ice and deals Physical damage.</p>
+      </li>
+
+      <li data-type="catalyze">
+        <span class="tag catalyze">Catalyze</span>
+        <p>Aggravate</p>
+        <p class="how formula"><span class="pill electro">Electro</span><span class="plus">+</span>Quicken</p>
+        <p class="how">Electro damage on a Quicken Aura deals extra damage.</p>
+      </li>
+
+      <li data-type="catalyze">
+        <span class="tag catalyze">Catalyze</span>
+        <p>Spread</p>
+        <p class="how formula"><span class="pill dendro">Dendro</span><span class="plus">+</span>Quicken</p>
+        <p class="how">Dendro damage on a Quicken Aura deals extra damage.</p>
+      </li>
+
+      <li data-type="other">
+        <span class="tag other">Other</span>
+        <p>Frozen</p>
+        <p class="how formula"><span class="pill hydro">Hydro</span><span class="plus">+</span><span class="pill cryo">Cryo</span></p>
+        <p class="how">Freezes the target in place so it cannot move or attack.</p>
+      </li>
+
+      <li data-type="other">
+        <span class="tag other">Other</span>
+        <p>Quicken</p>
+        <p class="how formula"><span class="pill electro">Electro</span><span class="plus">+</span><span class="pill dendro">Dendro</span></p>
+        <p class="how">Creates a Quicken Aura that enables Aggravate and Spread.</p>
+      </li>
+
+      <li data-type="other">
+        <span class="tag other">Other</span>
+        <p>Crystallize</p>
+        <p class="how formula"><span class="pill geo">Geo</span><span class="plus">+</span>Pyro / Hydro / Electro / Cryo</p>
+        <p class="how">Creates a shield shard that protects your character.</p>
+      </li>
+
+      <li data-type="lunar">
+        <span class="tag lunar">Lunar</span>
+        <p>Lunar-Charged</p>
+        <p class="how formula"><span class="pill electro">Electro</span><span class="plus">+</span><span class="pill hydro">Hydro</span></p>
+        <p class="how">The Lunar version of Electro-Charged. See the Lunar Elements page.</p>
+      </li>
+
+      <li data-type="lunar">
+        <span class="tag lunar">Lunar</span>
+        <p>Lunar-Bloom</p>
+        <p class="how formula"><span class="pill dendro">Dendro</span><span class="plus">+</span><span class="pill hydro">Hydro</span></p>
+        <p class="how">The Lunar version of Bloom. See the Lunar Elements page.</p>
+      </li>
+
+      <li data-type="lunar">
+        <span class="tag lunar">Lunar</span>
+        <p>Lunar-Crystallize</p>
+        <p class="how formula"><span class="pill geo">Geo</span><span class="plus">+</span><span class="pill hydro">Hydro</span></p>
+        <p class="how">The Lunar version of Crystallize. See the Lunar Elements page.</p>
+      </li>
+
+    </ul>
+  </section>
+
+  <section class="card wide">
+    <h2>Element chart</h2>
+    <div class="matrix-wrap">
+      <table class="matrix">
+        <thead>
+          <tr>
+            <th></th>
+            <th style="background:#e0562a">Pyro</th>
+            <th style="background:#2f80d8">Hydro</th>
+            <th style="background:#8a52c8">Electro</th>
+            <th style="background:#4aaed0">Cryo</th>
+            <th style="background:#5e9f2c">Dendro</th>
+            <th style="background:#2aa58a">Anemo</th>
+            <th style="background:#c9923a">Geo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th style="background:#e0562a">Pyro</th>
+            <td class="m-same">-</td><td class="m-amp">Vaporize</td><td class="m-trans">Overloaded</td><td class="m-amp">Melt</td><td class="m-trans">Burning</td><td class="m-trans">Swirl</td><td class="m-oth">Crystallize</td>
+          </tr>
+          <tr>
+            <th style="background:#2f80d8">Hydro</th>
+            <td class="m-amp">Vaporize</td><td class="m-same">-</td><td class="m-trans">Electro-Charged</td><td class="m-oth">Frozen</td><td class="m-trans">Bloom</td><td class="m-trans">Swirl</td><td class="m-oth">Crystallize</td>
+          </tr>
+          <tr>
+            <th style="background:#8a52c8">Electro</th>
+            <td class="m-trans">Overloaded</td><td class="m-trans">Electro-Charged</td><td class="m-same">-</td><td class="m-trans">Superconduct</td><td class="m-oth">Quicken</td><td class="m-trans">Swirl</td><td class="m-oth">Crystallize</td>
+          </tr>
+          <tr>
+            <th style="background:#4aaed0">Cryo</th>
+            <td class="m-amp">Melt</td><td class="m-oth">Frozen</td><td class="m-trans">Superconduct</td><td class="m-same">-</td><td class="m-none">none</td><td class="m-trans">Swirl</td><td class="m-oth">Crystallize</td>
+          </tr>
+          <tr>
+            <th style="background:#5e9f2c">Dendro</th>
+            <td class="m-trans">Burning</td><td class="m-trans">Bloom</td><td class="m-oth">Quicken</td><td class="m-none">none</td><td class="m-same">-</td><td class="m-none">none</td><td class="m-none">none</td>
+          </tr>
+          <tr>
+            <th style="background :#2aa58a">Anemo</th>
+            <td class="m-trans">Swirl</td><td class="m-trans">Swirl</td><td class="m-trans">Swirl</td><td class="m-trans">Swirl</td><td class="m-none">none</td><td class="m-same">-</td><td class="m-none">none</td>
+          </tr>
+          <tr>
+            <th style="background:#c9923a">Geo</th>
+            <td class="m-oth">Crystallize</td><td class="m-oth">Crystallize</td><td class="m-oth">Crystallize</td><td class="m-oth">Crystallize</td><td class="m-none">none</td><td class="m-none">none</td><td class="m-same">-</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="matrix-legend">
+      <li><span class="tag amplifying">Amplifying</span></li>
+      <li><span class="tag transformative">Transformative</span></li>
+      <li><span class="tag other">Other</span></li>
+    </ul>
+  </section>
+
+</main>
+
+<script src="region.js"></script>
+</body>
+</html>

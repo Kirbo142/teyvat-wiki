@@ -1,8 +1,11 @@
+# Project teyvat wiki
+
+## Student
 Milan Smit 97129336
 
 
 
-Projectgegevens:
+## Projectgegevens:
 
 Projectplan: Genshin Impact-wiki sprint 4
 

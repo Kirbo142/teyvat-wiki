@@ -112,6 +112,7 @@ nav a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 /* Button colors: change --c on any button */
 .b1 { --c: #3d5a45; }
 .b2 { --c: #4a5f8a; }
+.b17 { --c: #a8742a; }
 .b3 { --c: #2a8c82; } /* Mondstadt - Anemo */
 .b4 { --c: #9a6f1c; } /* Liyue - Geo */
 .b5 { --c: #7b4fb0; } /* Inazuma - Electro */

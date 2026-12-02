@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artifacts - Teyvat Wiki</title>
+<link rel="stylesheet" href="../css/region.css">
+<link rel="stylesheet" href="../css/artifacts.css">
+</head>
+<body class="theme-artifacts">
+
+<header class="region-header">
+  <a class="back-home" href="../index.html">&larr; Home</a>
+  <h1>Artifacts</h1>
+  <p>Every artifact set, sorted by region</p>
+</header>
+
+<main class="artifacts-main">
+  <div class="filters" id="regionFilters" role="group" aria-label="Filter by region"></div>
+  <div id="artifactGroups"></div>
+</main>
+
+<dialog class="artifact-dialog" id="artifactDialog" aria-labelledby="dialogTitle">
+  <div class="dialog-inner">
+    <button class="dialog-close" id="dialogClose" aria-label="Close">&times;</button>
+    <h2 id="dialogTitle"></h2>
+    <p class="dialog-region" id="dialogRegion"></p>
+    <div class="carousel">
+      <div class="carousel-view"><div class="carousel-track" id="carouselTrack"></div></div>
+      <button class="carousel-btn prev" id="prevPiece" aria-label="Previous piece">&lsaquo;</button>
+      <button class="carousel-btn next" id="nextPiece" aria-label="Next piece">&rsaquo;</button>
+    </div>
+    <p class="carousel-caption" id="carouselCaption" aria-live="polite"></p>
+    <div class="dots" id="carouselDots"></div>
+    <div class="bonus" id="dialogBonus"></div>
+  </div>
+</dialog>
+
+<script src="../data/artifacts.js"></script>
+<script src="../js/artifacts.js"></script>
+</body>
+</html>

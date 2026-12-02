@@ -1,0 +1,65 @@
+/* Artifacts page. Header, cards and buttons come from region.css. */
+.theme-artifacts {
+  --accent: #a8742a;
+  --g1: #2d2140; --g2: #6b4a8a; --g3: #c79a3a;
+  --glow1: rgba(255, 214, 130, .45); --glow2: rgba(190, 140, 255, .4);
+  --icon: none;
+}
+.artifacts-main { max-width: 1280px; margin: 0 auto; padding: 36px 28px 64px; }
+.artifacts-main .filters { margin-bottom: 30px; }
+
+.region-group { margin: 0 0 44px; }
+.region-group[hidden] { display: none; }
+.region-group h2 { margin: 0 0 18px; padding-left: 14px; border-left: 6px solid var(--rc); font-size: 1.6rem; line-height: 1.2; }
+
+.set-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; }
+.set-card {
+  display: flex; flex-direction: column; width: 100%; padding: 0; border: 0; border-radius: 20px; overflow: hidden;
+  background: var(--card); color: inherit; font: inherit; text-align: center; cursor: pointer;
+  box-shadow: 0 2px 14px rgba(60, 40, 90, .1); transition: transform .2s ease, box-shadow .2s ease;
+}
+.set-card:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(60, 40, 90, .2); }
+.set-thumb {
+  display: grid; place-items: center; padding: 16px; aspect-ratio: 1;
+  background: radial-gradient(circle at 30% 20%, rgba(255, 255, 255, .4), transparent 55%), var(--rc);
+}
+.set-thumb img { width: 100%; max-width: 140px; height: auto; }
+.placeholder {
+  display: grid; place-items: center; width: 100%; max-width: 140px; aspect-ratio: 1; padding: 10px; border-radius: 16px;
+  background: rgba(255, 255, 255, .2); color: #fff; font: 600 .9rem/1.3 system-ui, sans-serif; text-align: center;
+}
+.set-name { padding: 12px 12px 16px; font-weight: 700; font-size: 1rem; line-height: 1.25; }
+
+/* Pop-up with the darkened background */
+.artifact-dialog { width: min(560px, 92vw); padding: 0; border: 0; border-radius: 22px; overflow: hidden; background: var(--bg); color: var(--ink); box-shadow: 0 20px 60px rgba(0, 0, 0, .45); }
+.artifact-dialog::backdrop { background: rgba(10, 8, 20, .55); }
+.dialog-inner { position: relative; padding: 26px 26px 28px; }
+.dialog-inner h2 { margin: 0 44px 0 0; font-size: 1.5rem; line-height: 1.2; }
+.dialog-region { margin: 2px 0 0; color: var(--muted); }
+.dialog-close { position: absolute; top: 14px; right: 16px; width: 38px; height: 38px; border: 0; border-radius: 50%; background: rgba(0, 0, 0, .08); font-size: 1.5rem; line-height: 1; cursor: pointer; }
+.dialog-close:hover { background: rgba(0, 0, 0, .16); }
+
+/* Carousel */
+.carousel { position: relative; margin: 16px 0 0; }
+.carousel-view { overflow: hidden; border-radius: 16px; background: radial-gradient(circle at 30% 20%, rgba(255, 255, 255, .4), transparent 55%), var(--rc); }
+.carousel-track { display: flex; transition: transform .35s ease; }
+.carousel-slide { flex: 0 0 100%; display: grid; place-items: center; min-height: 290px; padding: 24px; }
+.carousel-slide img { width: 100%; max-width: 250px; height: auto; }
+.carousel-slide .placeholder { max-width: 220px; font-size: 1.1rem; }
+.carousel-btn {
+  position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; border-radius: 50%;
+  background: rgba(255, 255, 255, .92); color: #2f2a22; font-size: 1.7rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+.carousel-btn:hover { background: #fff; }
+.carousel-btn.prev { left: 10px; }
+.carousel-btn.next { right: 10px; }
+.carousel-caption { margin: 12px 0 0; text-align: center; font-weight: 700; }
+.dots { display: flex; justify-content: center; gap: 8px; margin-top: 10px; }
+.dot { width: 11px; height: 11px; padding: 0; border: 0; border-radius: 50%; background: #d9d0be; cursor: pointer; }
+.dot.active { background: var(--rc); }
+.bonus { margin-top: 18px; }
+.bonus p { margin: 8px 0 0; color: var(--muted); }
+.bonus strong { color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) { .carousel-track, .set-card { transition: none; } }
+@media (max-width: 640px) { .artifacts-main { padding: 28px 16px 48px; } .set-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
